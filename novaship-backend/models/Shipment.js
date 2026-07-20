@@ -5,6 +5,7 @@ const PartySchema = new mongoose.Schema(
         name: { type: String, required: true, trim: true },
         address: { type: String, required: true, trim: true },
         phone: { type: String, trim: true },
+        email: { type: String, trim: true },
     },
     { _id: false }
 );
@@ -72,6 +73,8 @@ const ShipmentSchema = new mongoose.Schema(
         receiver: { type: PartySchema, required: true },
         package: { type: PackageSchema, required: true },
         payment: { type: PaymentSchema, required: true },
+        carrier: { type: String, trim: true },
+        estimatedDelivery: { type: String, trim: true },
         mode: {
             type: String,
             enum: ["Air Freight", "Sea Freight", "Land Freight"],

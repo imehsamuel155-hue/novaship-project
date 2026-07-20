@@ -7,7 +7,7 @@
    ========================================================= */
 
 // Change this once your backend is deployed somewhere real.
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "https://novaship-project.onrender.com/api";
 
 // Admin login token — kept in a plain JS variable only (no localStorage),
 // so you'll need to log in again after refreshing the page. That's expected.
